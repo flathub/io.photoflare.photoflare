@@ -53,8 +53,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/PhotoFlare/photoflare.git",
-                    "tag": "v1.7.6",
-                    "commit": "ee68aa7c0f5e6995a61c1934666f6e4ea7bd72af",
+                    "tag": "v1.7.7",
+                    "commit": "0f8bef5ea35af56cb2bce4802c5da0efc227d5d7",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
